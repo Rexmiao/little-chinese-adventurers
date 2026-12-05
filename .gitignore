@@ -1,0 +1,16 @@
+node_modules/
+.cache/
+playwright-report/
+test-results/
+qa-output/
+*.zip
+.DS_Store
+__pycache__/
+.openai/local/
+desktop-release/
+*.exe
+
+.openai/
+.env
+.env.*
+*.log

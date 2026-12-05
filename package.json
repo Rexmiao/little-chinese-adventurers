@@ -1,0 +1,23 @@
+{
+  "name": "little-chinese-adventurers",
+  "version": "1.5.0",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.cjs",
+  "description": "为两个小朋友制作的亲子中文冒险游戏",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "playwright test",
+    "desktop:dev": "electron .",
+    "desktop:build": "node tools/build-desktop.mjs",
+    "desktop:verify": "node tools/test-desktop.mjs",
+    "audio:neural": "python tools/build-neural-audio.py",
+    "check": "node --check dist/app.js && node --check dist/art.js && node --check dist/curriculum.js && node --check dist/storage.js && node --check dist/stories.js && node --check dist/audio-player.js && node --check dist/audio-catalog.js && node --check dist/activities.js && node --check dist/construction-art.js && node --check dist/drag-controller.js && node --check server.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0"
+  }
+}

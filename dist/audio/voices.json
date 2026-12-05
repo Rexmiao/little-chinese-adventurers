@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-05T06:23:31.618406+00:00",
+  "defaultVoice": "xiaoxiao",
+  "voices": [
+    {
+      "id": "xiaoxiao",
+      "name": "晓晓",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "manifest": "audio/manifest.json",
+      "clips": 413,
+      "bytes": 12222432
+    },
+    {
+      "id": "xiaoyi",
+      "name": "晓伊",
+      "voice": "zh-CN-XiaoyiNeural",
+      "manifest": "audio/voices/xiaoyi/manifest.json",
+      "clips": 413,
+      "bytes": 12304080
+    },
+    {
+      "id": "yunxi",
+      "name": "云希",
+      "voice": "zh-CN-YunxiNeural",
+      "manifest": "audio/voices/yunxi/manifest.json",
+      "clips": 413,
+      "bytes": 12191616
+    }
+  ],
+  "totalClips": 1239,
+  "totalBytes": 36718128
+}
