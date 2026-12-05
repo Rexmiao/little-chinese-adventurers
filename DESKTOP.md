@@ -2,11 +2,19 @@
 
 当前版本为 **v1.5.0 简单写字版**，保留晓晓、晓伊、云希三种声音。
 
+## 不下载，先在线试玩
+
+打开[在线试玩](https://little-chinese-adventurers-play.totalbluebell3.chatgpt.site)，即可在浏览器中体验同样的四个世界、24 关、拖拽、三种配音和写字小乐园，不用下载 EXE、安装 Node.js 或注册游戏账号。个人网站的[项目介绍](https://rexy.levyquant.ai/projects/little-chinese-adventurers/)也有试玩入口。
+
+在线版打开或重新载入时需要网络，尚未加载的音频会按需从站点读取，没有安装式离线缓存。电脑或手机浏览器可以使用设备支持的鼠标、触屏或笔；自动化触屏检查不代表所有实体设备均已实测。
+
+试玩进度保存在当前浏览器、当前站点的数据中，不与桌面版、其他浏览器或其他设备自动同步。清理站点数据或使用无痕窗口可能丢失记录；想保留或迁移时，在家长页导出 JSON，再到目标游戏导入。
+
 ## 下载与打开
 
 从 [GitHub Releases](https://github.com/Rexmiao/little-chinese-adventurers/releases/latest) 下载 Windows x64 EXE。先关闭正在运行的旧游戏，再双击下载的新版文件。
 
-不用安装 Node.js、打开命令窗口或额外安装中文声音。程序包含运行环境，第一次打开可能稍慢；关闭游戏窗口就是退出。Windows EXE 不能在 iPad 上运行；浏览器版的启动方法见 [README](README.md#run-the-browser-version-from-source)。
+不用安装 Node.js、打开命令窗口或额外安装中文声音。程序包含运行环境，第一次打开可能稍慢；关闭游戏窗口就是退出。Windows EXE 不能在 iPad 上运行；可选[在线浏览器试玩](https://little-chinese-adventurers-play.totalbluebell3.chatgpt.site)，自行运行浏览器版的方法见 [README](README.md#run-the-browser-version-from-source)。
 
 该本地版本未购买代码签名证书，Windows 可能显示发布者未知。构建原始 v1.5.0 成品为 140,262,061 bytes，约 133.76 MiB；版本校验说明见 [验证摘要](docs/VALIDATION.md)。
 
@@ -41,7 +49,7 @@
 4. 勾选喜欢的声音，点击 **保存设置**，故事、题目、选项、角色回应、字音和鼓励都会沿用它。
 5. 可同时调整语速。声音设置由两个档案共享，关闭重开后继续使用。
 
-即使自动声音关闭，明确点击小喇叭或试听仍可听到本次声音。语音包包含三种声音各 413 段，总计 1,239 个 MP3；孩子播放和切换这些录音不需要联网或按次合成费用。
+即使自动声音关闭，明确点击小喇叭或试听仍可听到本次声音。语音包包含三种声音各 413 段，总计 1,239 个 MP3；桌面版已打包录音，播放和切换不需要联网或按次合成费用。在线试玩需要从站点读取录音，但不进行实时语音合成。
 
 这些是提前生成的 AI 合成声音，采用基本音色和语速；没有接入 Azure 情绪 API。若声音缺失，应用会尝试设备的备用普通话声音，实际能力取决于设备；也可由家长读出页面文字继续玩。
 

@@ -4,7 +4,7 @@ An AI-assisted Mandarin learning game for young heritage-language learners, desi
 
 This is an independent personal **AI Education** project. The shipped game uses an authored curriculum and pre-generated AI voices; it does not generate lessons or call a language model while a child plays.
 
-[Download the Windows game](https://github.com/Rexmiao/little-chinese-adventurers/releases/latest) · [Project page](https://rexy.levyquant.ai/projects/little-chinese-adventurers/) · [Product specification](SPEC.md) · [Build the EXE](BUILD.md) · [中文使用说明](DESKTOP.md)
+[Play online](https://little-chinese-adventurers-play.totalbluebell3.chatgpt.site) · [Download the Windows game](https://github.com/Rexmiao/little-chinese-adventurers/releases/latest) · [Project page](https://rexy.levyquant.ai/projects/little-chinese-adventurers/) · [Product specification](SPEC.md) · [Build the EXE](BUILD.md) · [中文使用说明](DESKTOP.md)
 
 ![The four adventure worlds](docs/images/home.png)
 
@@ -21,9 +21,19 @@ This is an independent personal **AI Education** project. The shipped game uses 
 
 ## Play
 
+### In a browser
+
+Open the [online trial](https://little-chinese-adventurers-play.totalbluebell3.chatgpt.site) without downloading an EXE or installing Node.js. It includes the same four worlds, 24 missions, hands-on activities, three narration voices, and handwriting playground. The personal [project page](https://rexy.levyquant.ai/projects/little-chinese-adventurers/) also links to the trial.
+
+Use a desktop or mobile browser, with mouse, touch, or pen input where the device supports it. Opening or reloading the hosted game requires internet access; pages and audio are served as static files, with narration loaded as needed. There is no installed offline cache. If a browser blocks automatic sound, tap a speaker or audition button.
+
+Progress is stored in that browser profile for the trial's site address. It is separate from the Windows app, a local server, other browsers, and other devices. There is no cloud sync: use the parent toolbox's JSON export/import to move progress. Clearing site data or using a private browsing session can remove the local record.
+
+### On Windows
+
 Download the EXE from [Releases](https://github.com/Rexmiao/little-chinese-adventurers/releases/latest), close any older running instance, and double-click it. The first launch may take a moment while the portable wrapper prepares its runtime. Closing the game window exits it.
 
-The Windows release is unsigned. It is a Windows x64 application; an EXE does not run on an iPad. A browser version is also included as static files.
+The Windows release is unsigned. It is a Windows x64 application; an EXE does not run on an iPad. The online trial provides a browser option on other devices; compatibility with every physical touch device has not been established.
 
 **Choose a voice:** 家长 → 选择中文声音 → 试听／选择 → 保存设置. The small parent gate is `6 + 7`; it prevents accidental edits and is not authentication. The saved voice is used by stories, choices, and companions, and is retained after restarting.
 
