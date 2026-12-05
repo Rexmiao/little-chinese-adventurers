@@ -4,7 +4,7 @@
 
 ## 1. 服务对象与学习目标
 
-这是供家长陪同幼儿使用的普通话学习游戏，进度在使用设备上本地保存，初始设计面向约 4–5 岁、能听懂一些普通话而常用英文回答的传承语儿童。主题涵盖恐龙、动物和积木，书写练习支持尚在发展的精细动作能力。提供 Windows 单文件桌面版、[在线试玩](https://little-chinese-adventurers-play.totalbluebell3.chatgpt.site)以及可自行运行的浏览器静态文件。
+这是供家长陪同幼儿使用的普通话学习游戏，进度在使用设备上本地保存，初始设计面向约 4–5 岁、能听懂一些普通话而常用英文回答的传承语儿童。主题涵盖恐龙、动物和积木，书写练习支持尚在发展的精细动作能力。提供 Windows 单文件桌面版、[在线试玩](https://rexymiao-little-chinese-adventurers.static.hf.space)以及可自行运行的浏览器静态文件。
 
 首要目标是让孩子愿意参与中文交流，在熟悉场景中逐步从听懂、指认走向说出一个词或短语。认字融入故事；写字小乐园提供简单描字，线下画画、描画和笔画活动仍保留。游戏不诊断语言发展，也不以写字整齐、发音分数或答题速度衡量孩子。
 
@@ -126,7 +126,7 @@
 
 档案、昵称、年龄、完成记录及设置继续通过前端 `localStorage` 保存，存储键为 `little-chinese-adventure-v1`。桌面版默认使用固定的 `%APPDATA%\LittleChineseAdventurers` 应用数据目录，不把数据保存在单文件程序临时解包目录内。同一电脑、同一 Windows 用户下移动 `.exe`、更新版本或正常关闭窗口应保留两个孩子的记录，不主动删除进度。
 
-浏览器版的存储仍按来源区分：浏览器、浏览器配置、设备、协议、主机名或端口变化，都可能看到另一份进度。例如在线试玩、localhost 与 127.0.0.1 不应视为同一份存储。桌面版不能自动读取 Edge、Chrome 等浏览器的旧记录，也不与其自动同步。
+浏览器版的存储仍按来源区分：浏览器、浏览器配置、设备、协议、主机名或端口变化，都可能看到另一份进度。例如在线试玩、旧试玩地址、新的 Hugging Face 地址、localhost 与 127.0.0.1 不应视为同一份存储。从旧地址换到新地址时，应先在原地址家长页导出 JSON，再在新地址导入。桌面版不能自动读取 Edge、Chrome 等浏览器的旧记录，也不与其自动同步。
 
 旧版迁移通过已有家长流程完成：在原浏览器版导出 JSON，在桌面版导入并确认覆盖两个档案及设置。导入前仍执行严格校验；旧版有效 v1 备份可用，数据结构没有为桌面版另建一套。跨电脑或跨 Windows 用户迁移也使用 JSON 备份。
 
@@ -152,7 +152,8 @@
 
 ## 5. 技术与运行约束
 
-- 在线试玩地址：[打开浏览器版](https://little-chinese-adventurers-play.totalbluebell3.chatgpt.site)。访客可匿名进入，无需下载 EXE、安装 Node.js、注册游戏账号或提供 API 密钥；个人网站项目页提供试玩入口。
+- 在线试玩部署在作者个人账号的 [Hugging Face Space](https://huggingface.co/spaces/Rexymiao/little-chinese-adventurers)，采用 `sdk: static`、`app_file: index.html`，只上传现有 `dist/` 页面和素材。源码与 EXE 仍由 GitHub 分发，个人网站项目页链接到游戏直达地址；部署复现见 [HOSTING.md](HOSTING.md)。当前不设置 GitHub 自动同步，更新源码后需另行上传静态文件。
+- 在线试玩地址：[打开浏览器版](https://rexymiao-little-chinese-adventurers.static.hf.space)。访客可匿名进入，无需下载 EXE、安装 Node.js、注册游戏账号或提供 API 密钥；个人网站项目页提供试玩入口。
 - 在线试玩使用现有 `dist` 静态资源，保留四个世界、24 关、拖放、三种配音、写字板及 JSON 备份流程。打开页面与读取音频需要网络，不增加在线模型推理、识别或评分；手机浏览器可使用可用的触控输入，具体设备能力仍需实际确认。
 - 前端使用原生 HTML、CSS 和 JavaScript ESM，`dist` 是静态应用。桌面封装使用 Electron 与 electron-builder 的 Windows x64 portable 单文件形式。
 - 桌面构建输出为 `desktop-release/小小中文探险家.exe`，通过 [GitHub Releases](https://github.com/Rexmiao/little-chinese-adventurers/releases/latest) 分发。v1.5.0 原始成品为 140,262,061 bytes，约 133.76 MiB，SHA256：`6D4691BF235B29A0460F6952B7AB3FC0A5744AD7F0DD1B69C5023BF435F1CB90`。从干净克隆生成 EXE 的完整步骤见 [BUILD.md](BUILD.md)。

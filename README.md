@@ -4,7 +4,7 @@ An AI-assisted Mandarin learning game for young heritage-language learners, desi
 
 This is an independent personal **AI Education** project. The shipped game uses an authored curriculum and pre-generated AI voices; it does not generate lessons or call a language model while a child plays.
 
-[Play online](https://little-chinese-adventurers-play.totalbluebell3.chatgpt.site) · [Download the Windows game](https://github.com/Rexmiao/little-chinese-adventurers/releases/latest) · [Project page](https://rexy.levyquant.ai/projects/little-chinese-adventurers/) · [Product specification](SPEC.md) · [Build the EXE](BUILD.md) · [中文使用说明](DESKTOP.md)
+[Play online](https://rexymiao-little-chinese-adventurers.static.hf.space) · [Download the Windows game](https://github.com/Rexmiao/little-chinese-adventurers/releases/latest) · [Project page](https://rexy.levyquant.ai/projects/little-chinese-adventurers/) · [Product specification](SPEC.md) · [Build the EXE](BUILD.md) · [中文使用说明](DESKTOP.md)
 
 ![The four adventure worlds](docs/images/home.png)
 
@@ -23,11 +23,13 @@ This is an independent personal **AI Education** project. The shipped game uses 
 
 ### In a browser
 
-Open the [online trial](https://little-chinese-adventurers-play.totalbluebell3.chatgpt.site) without downloading an EXE or installing Node.js. It includes the same four worlds, 24 missions, hands-on activities, three narration voices, and handwriting playground. The personal [project page](https://rexy.levyquant.ai/projects/little-chinese-adventurers/) also links to the trial.
+The trial is hosted in the author's public [Hugging Face Space](https://huggingface.co/spaces/Rexymiao/little-chinese-adventurers); the play link opens the game directly. Source code and Windows releases remain on GitHub.
+
+Open the [online trial](https://rexymiao-little-chinese-adventurers.static.hf.space) without downloading an EXE or installing Node.js. It includes the same four worlds, 24 missions, hands-on activities, three narration voices, and handwriting playground. The personal [project page](https://rexy.levyquant.ai/projects/little-chinese-adventurers/) also links to the trial.
 
 Use a desktop or mobile browser, with mouse, touch, or pen input where the device supports it. Opening or reloading the hosted game requires internet access; pages and audio are served as static files, with narration loaded as needed. There is no installed offline cache. If a browser blocks automatic sound, tap a speaker or audition button.
 
-Progress is stored in that browser profile for the trial's site address. It is separate from the Windows app, a local server, other browsers, and other devices. There is no cloud sync: use the parent toolbox's JSON export/import to move progress. Clearing site data or using a private browsing session can remove the local record.
+Progress is stored in that browser profile for the trial's site address. The previous trial address has separate storage; export its progress there and import it here to continue. It is separate from the Windows app, a local server, other browsers, and other devices. There is no cloud sync: use the parent toolbox's JSON export/import to move progress. Clearing site data or using a private browsing session can remove the local record.
 
 ### On Windows
 
@@ -40,6 +42,8 @@ The Windows release is unsigned. It is a Windows x64 application; an EXE does no
 **Open handwriting:** scroll below the four worlds on the home page → 写字小乐园 → 写一写. No parent gate is needed. Drawn strokes remain while resizing or adjusting settings on that page; leaving the handwriting activity clears its practice canvas. It does not alter the 24-mission star total.
 
 ![Introductory handwriting](docs/images/handwriting.png)
+
+To reproduce or update the static deployment, see [HOSTING.md](HOSTING.md). A GitHub source push does not automatically redeploy the Space.
 
 ## Run the browser version from source
 

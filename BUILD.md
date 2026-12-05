@@ -96,11 +96,13 @@ Unlike diagnostic checks, normal development play uses the application's normal 
 
 ## Optional: publish the browser version
 
-The [online trial](https://little-chinese-adventurers-play.totalbluebell3.chatgpt.site) serves the existing `dist/` application. The browser game does not need the Electron shell, an EXE build, Node.js on the visitor's device, or a backend API.
+The public trial is maintained in the author's [Hugging Face Space](https://huggingface.co/spaces/Rexymiao/little-chinese-adventurers). Follow [HOSTING.md](HOSTING.md) to deploy the included static files with the `hf` CLI. Hosting does not require building an EXE or regenerating voices.
+
+The [online trial](https://rexymiao-little-chinese-adventurers.static.hf.space) serves the existing `dist/` application. The browser game does not need the Electron shell, an EXE build, Node.js on the visitor's device, or a backend API.
 
 For another static deployment, publish the contents of **`dist/`** to an HTTPS static host, with `index.html` as the entry point. Keep the JavaScript modules, CSS, SVGs, JSON manifests, and the entire `audio/` tree together, including `audio/voices/xiaoyi/` and `audio/voices/yunxi/`. Asset paths are relative to the game files. Do not publish the development cache, `node_modules/`, child backups, or desktop build output.
 
-The hosted page loads narration files when needed. Opening or reloading requires access to the host; the app has no service worker or installed offline cache. Browser progress belongs to that site's origin and does not automatically sync with the EXE or a local server. Use the existing parent JSON backup/import flow to migrate it.
+The hosted page loads narration files when needed. Opening or reloading requires access to the host; the app has no service worker or installed offline cache. Browser progress belongs to that site's origin and does not automatically sync with the EXE or a local server. Use the existing parent JSON backup/import flow to migrate it, including from the previous trial host. Changing the host does not carry browser storage over automatically.
 
 This is an additional delivery route for the same v1.5.0 game. It does not change the Windows release or its checksum.
 
